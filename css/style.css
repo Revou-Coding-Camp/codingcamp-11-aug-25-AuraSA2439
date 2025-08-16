@@ -1,0 +1,172 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: linear-gradient(#201335, #4F4789);
+    color: white;
+}
+
+/* Navbar */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+    padding: 10px 20px;
+    background-color: #FFB17A;
+}
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+nav {
+    width: 40%;
+    display: flex;
+    flex-direction: row;
+    border: 1px solid white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+nav a {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-right: 1px solid white;
+    border-left: 1px solid white;
+    padding: 6px 12px;
+    text-decoration: none;
+    color: white;
+    white-space: nowrap;
+}
+nav a:hover {
+    background-color: #4F4789;
+}
+
+
+/* index.html */
+/* Hero */
+.hero {
+    text-align: left;
+    padding: 50px;
+    border-bottom: 1px solid #ccc;
+}
+.hero h1 {
+    margin: 0;
+}
+.hero img {
+    display: block;
+    margin: 20px auto;
+    width: 100%;
+    max-width: 1200px;
+    height: 400px;
+    background-color: #eee;
+    object-fit: cover;
+}
+
+/* Headquarters */
+.headquarter {
+    padding: 40px;
+    text-align: center;
+    border-bottom: 1px solid #ccc;
+}
+.headquarter h2 {
+    margin-bottom: 30px;
+}
+.cities {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+.city {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.circle {
+    width: 120px;
+    height: 120px;
+    border: 2px solid white;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+
+/* Contact form */
+.contact {
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    border-bottom: 1px solid #ccc;
+}
+form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+form input, form textarea, form select, form button {
+    padding: 8px;
+    font-size: 14px;
+}
+form button {
+    background-color: #FFB17A;
+    border: 1px solid white;
+    border-radius: 4px;
+}
+form textarea {
+    resize: none;
+    height: 80px;
+}
+.output {
+    flex: 1;
+    border: 1px solid white;
+    padding: 15px;
+    font-size: 14px;
+}
+
+
+/* profile.html */
+.profile {
+  padding: 40px;
+  text-align: center;
+  border-bottom: 1px solid #ccc;
+}
+.profile h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+.profile p {
+  max-width: 800px;
+  margin: 0 auto 30px auto;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.profile h3 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+.team {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+.member {
+  text-align: center;
+}
+.member .circle {
+  width: 120px;
+  height: 120px;
+  border: 2px solidwhite;
+  border-radius: 50%;
+  margin: 0 auto 10px auto;
+}
+
+/* Footer */
+footer {
+    background-color: #201335;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+}
